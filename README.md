@@ -5,7 +5,7 @@ This project uses Python and SQL to explore student performance across courses, 
 
 Student identities are excluded from the dataset to protect anonymity and maintain confidentiality.
 
-### Outlier Detection and Data Inclusion Criteria
+## Outlier Detection and Data Inclusion Criteria
 
 When evaluating student performance and the effectiveness of instructional support, it is important to account for differences in students' initial proficiency and engagement levels.
 
